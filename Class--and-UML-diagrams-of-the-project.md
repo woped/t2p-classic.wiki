@@ -1,0 +1,2 @@
+Using the [Class Visualizer software](http://www.class-visualizer.net/) it is possible to visualize most of the classes as class- and UML-diagrams.
+For instructions on how to load the classes into the visualizer see [FAQ question 2](http://www.class-visualizer.net/faq.html) on their site.
