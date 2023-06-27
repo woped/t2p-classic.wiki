@@ -1,3 +1,7 @@
-Please place the Links to the further documentation in the List below:
+<h1>Time Trigger Logic implementation</h1>
 
-* Add Links here
+**Debugging Insights **
+
+**Updated Logic**
+
+**Further Ideas**
