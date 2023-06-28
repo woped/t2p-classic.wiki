@@ -1,1 +1,0 @@
-Um die individuelle Installation von WordNet innerhalb der T2P-Anwendung zu vermeiden, soll eine API entwickelt werden, die an WordNet angebunden ist. Zur Umsetzung werden alle Funktionalitäten, die in T2P verwendet werden, in der Python-API implementiert. Perspektivisch besteht dadurch auch die Möglichkeit, dass im P2T-Projekt die API angesprochen wird.
