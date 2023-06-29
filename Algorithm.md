@@ -4,17 +4,17 @@
  
 _Old Logic_
 
-```private static void checkIsTimeTriggered(`
-      `TreeGraphNode node, Collection<TypedDependency> dependencies, Action action) {`
-    `logger.info("Check for time trigger.");`
-    `List<TypedDependency> _toCheck =`
-       `SearchUtils.findDependency(ListUtils.getList("tmod"), dependencies);`
-    `for (TypedDependency td : _toCheck) {`
-      `if (td.gov().equals(node)) {`
-       `action.setTriggerType(TriggerType.TRIGGER_TYPE_TIME);`
-      `}`
-    `}`
-  `}```
+```private static void checkIsTimeTriggered(
+      TreeGraphNode node, Collection<TypedDependency> dependencies, Action action) {
+    logger.info("Check for time trigger.");
+    List<TypedDependency> _toCheck =
+       SearchUtils.findDependency(ListUtils.getList("tmod"), dependencies);
+    for (TypedDependency td : _toCheck) {
+      if (td.gov().equals(node)) {
+       action.setTriggerType(TriggerType.TRIGGER_TYPE_TIME);
+      }
+    }
+  }```
 
 * Method CheckIsTimeTriggered checks for dependencies
 * Dependencies are set in Method CreateSentence via StanfordParser
