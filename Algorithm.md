@@ -4,7 +4,7 @@
  
 _Old Logic_
 
-`private static void checkIsTimeTriggered(`
+```private static void checkIsTimeTriggered(`
       `TreeGraphNode node, Collection<TypedDependency> dependencies, Action action) {`
     `logger.info("Check for time trigger.");`
     `List<TypedDependency> _toCheck =`
@@ -14,7 +14,7 @@ _Old Logic_
        `action.setTriggerType(TriggerType.TRIGGER_TYPE_TIME);`
       `}`
     `}`
-  `}`
+  `}```
 
 * Method CheckIsTimeTriggered checks for dependencies
 * Dependencies are set in Method CreateSentence via StanfordParser
